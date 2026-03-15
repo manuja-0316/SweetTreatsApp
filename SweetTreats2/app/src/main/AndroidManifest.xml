@@ -1,0 +1,44 @@
+<<<<<<< Original<?xml version="1.0" encoding="utf-8"?><manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+<application
+    android:allowBackup="true"
+    android:icon="@mipmap/ic_launcher"
+    android:label="@string/app_name"
+    android:roundIcon="@mipmap/ic_launcher_round"
+    android:supportsRtl="true"
+    android:theme="@style/Theme.SweetTreats">
+    <activity
+        android:name=".AdminDashboardActivity"
+        android:exported="false" />
+    <activity
+        android:name=".FeedbackActivity"
+        android:exported="false" />
+    <activity android:name=".PaymentActivity" />
+    <activity android:name=".CartActivity" />
+    <activity android:name=".CustomerMenuActivity" />
+    <activity android:name=".RegisterActivity" />
+    <activity android:name=".AdminLoginActivity" />
+    <activity android:name=".CustomerLoginActivity" />
+    <activity android:name=".LoginSelectionActivity" /><!-- SPLASH SCREEN -->
+    <activity
+        android:name=".SplashActivity"
+        android:exported="true">
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+    </activity>
+</application>
+
+</manifest>=======
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<application>
+    <activity
+        android:name="com.example.sweettreats.AddProductActivity"
+        android:exported="false"
+
+        />
+</application>
+</manifest>>>>>>>> Added
